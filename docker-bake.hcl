@@ -32,9 +32,7 @@ target "1x" {
   }
 
   tags = [
-    "docker.io/skpr/opensearch:1.3.x-${VERSION}-${STREAM}",
     "docker.io/skpr/opensearch:1.x-${VERSION}-${STREAM}",
-    "ghcr.io/skpr/opensearch:1.3.x-${VERSION}-${STREAM}",
     "ghcr.io/skpr/opensearch:1.x-${VERSION}-${STREAM}",
   ]
 }
@@ -44,7 +42,7 @@ target "2x" {
   context  = "2.x"
 
   contexts = {
-    from_image = "docker-image://docker.io/opensearchproject/opensearch:2.19.4"
+    from_image = "docker-image://docker.io/opensearchproject/opensearch:2.19.8"
   }
 
   tags = [
@@ -58,7 +56,7 @@ target "3x" {
   context  = "3.x"
 
   contexts = {
-    from_image = "docker-image://docker.io/opensearchproject/opensearch:3.4.0"
+    from_image = "docker-image://docker.io/opensearchproject/opensearch:3.10.1"
   }
 
   tags = [

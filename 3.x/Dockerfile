@@ -1,4 +1,4 @@
-FROM docker.io/opensearchproject/opensearch:3.7.0
+FROM from_image
 
 ENV OPENSEARCH_JAVA_OPTS="-Xms512m -Xmx512m"
 
